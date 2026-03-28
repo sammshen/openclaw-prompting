@@ -1,0 +1,33 @@
+I’m planning my first trip to Japan and mostly know it through anime.
+
+I want to discover real places I can go to — not general activities — that help me:
+- experience everyday Japanese culture and social life
+- and also connect to anime or pop culture in some way
+
+Please break this into steps:
+
+Step 1: City Selection
+- Choose 3–5 cities that balance:
+  (a) authentic local culture
+  (b) strong anime or pop culture presence
+
+Step 2: Place Discovery
+- For each city, list 5–8 specific places (not activities)
+- Focus on:
+  - neighborhoods, streets, shops, cafés, landmarks, or districts
+  - places that reflect daily life OR anime culture
+
+Step 3: Filtering & Curation
+- Select the top 10 places across all cities
+- Ensure:
+  - variety (neighborhoods, food spots, cultural areas, anime-related places)
+  - beginner-friendly
+  - mix of well-known and less obvious places
+
+Step 4: Output Format
+- Organize by city
+- For each place, include ONLY:
+  - Name
+  - 1-line description
+- Keep everything concise and scannable
+- No long explanations, tips, or extra commentary
