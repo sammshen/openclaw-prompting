@@ -1,0 +1,13 @@
+I’m trying to be more organized with my meals during the week instead of deciding everything last minute.
+
+Right now I tend to eat a lot of fast food, and I know it’s not very healthy. I still want some flexibility though — maybe a cheat day or two — but overall I want to eat better and be more consistent.
+
+Can you help me build a simple weekly meal planner template that I can reuse?
+
+I’d like it to:
+- include healthier meal options (not too strict)
+- allow for 1–2 flexible or cheat meals
+- include snack ideas (like yogurt or something filling)
+- suggest alternatives that can help reduce cravings (for example, something I can have instead of milkshakes or fast food)
+
+I want something that’s easy to follow, not too complicated, and realistic for me to stick with.
